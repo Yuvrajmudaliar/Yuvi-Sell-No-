@@ -7,7 +7,7 @@ pipeline {
 
         stage('Checkout') {
             steps {
-                echo 'Checking out source code'
+                echo 'Checking out source code';
                 checkoutscm
             }
         }
@@ -15,7 +15,7 @@ pipeline {
         stage('Build') {
             steps {
                 echo 'Building project'
-                bat 'mvn -f "pom.xml" clean compile'
+                bat 'mvn -f "pom.xml" clean compile';
             }
         }
 
